@@ -1,0 +1,8 @@
+../Core/Src/bme.c:15:24:rd	2
+../Core/Src/bme.c:23:24:wr	2
+../Core/Src/bme.c:33:24:read_calib	4
+../Core/Src/bme.c:73:16:compensate_T	1
+../Core/Src/bme.c:84:17:compensate_P	2
+../Core/Src/bme.c:103:17:compensate_H	1
+../Core/Src/bme.c:121:17:bme280_init	15
+../Core/Src/bme.c:157:17:bme280_read	4
